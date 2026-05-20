@@ -17,7 +17,7 @@ Passionnée par le développement **Fullstack** et l'**Intelligence Artificielle
 
 ---
 
-### 🌟 Projets Phares
+### 🌟 Projets 
 
 - **📽️ Smart Gym Access (Computer Vision)** : Système de sécurité par reconnaissance faciale (dlib, OpenCV) avec automatisation via Firebase.
 - **🏥 Gestion de Cabinet Médical** : Application complète en Langage C pour le suivi des patients et la gestion des rendez-vous.
